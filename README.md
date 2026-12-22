@@ -5,7 +5,7 @@ I combine quantum chemistry, Python and ML to build models that are checked agai
 
 ## What I work on
 
-- **Machine learning interatomic potentials (MLIPs)** for non-canonical DNA base pairs
+- **Machine learning interatomic potentials (MLIPs)** for enthalpy formation.
 - **Computational thermochemistry**: composite methods (G4) and ML corrections to cheaper methods
 - **LLM systems**: multi-agent workflows with LangGraph and retrieval-augmented generation
 
